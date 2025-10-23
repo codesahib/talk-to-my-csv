@@ -1,10 +1,16 @@
-
 streamlit
-langchain
-langchain-community>=0.2.0
-langchain-ollama
-openai
-chromadb
 pandas
-python-dotenv
-tiktoken
+requests
+
+# LangChain ecosystem
+langchain==1.0.2
+langchain-community==0.4
+langchain-ollama
+langchain-text-splitters==1.0.0
+
+# Vector embeddings
+chromadb
+sentence-transformers
+
+# Ollama client
+ollama
